@@ -1,0 +1,17 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bg-color: #f3f5f7;
+  --primary-color: #ffffff;
+  --secondary-color: #f4f4f4;
+  --accent-color: #588acc;
+  --btn-bg-color: #f4f4f6;
+  --highlight-color: #edf2ff;
+  --error-row-color: palevioletred; 
+  --muted-text-color: #646464;
+}
